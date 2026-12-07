@@ -164,7 +164,7 @@
   ];
   var HUBS = [
     // n, label, lon, lat, dx, dy, anchor
-    [1, "Liverpool (HQ)", -3.0, 53.4, -14, -12, "end", true],
+    [1, "England (UK)", -3.0, 53.4, -14, -12, "end", true],
     [2, "Europe", 10.0, 50.5, 14, 18, "start"],
     [3, "Kurdistan Region of Iraq", 45.0, 37.5, 14, 22, "start"],
     [4, "Syria", 36.0, 35.0, -14, 18, "end"],
@@ -191,11 +191,11 @@
         '<text class="num" x="' + x.toFixed(1) + '" y="' + (y + 3.5).toFixed(1) + '" text-anchor="middle">' + h[0] + "</text>" +
         (h[1] ? '<text x="' + (x + h[4]).toFixed(1) + '" y="' + (y + h[5]).toFixed(1) + '" text-anchor="' + h[6] + '">' + h[1] + "</text>" : "") + "</g>";
     });
-    return '<svg class="map" viewBox="0 0 800 350" role="img" aria-labelledby="' + id + '"><title id="' + id + '">Stylised dot map of the world showing land only, with no borders. Numbered points mark where Kurds for Christ hopes to connect Kurdish Christian communities: 1 Liverpool headquarters, 2 Europe, 3 Kurdistan Region of Iraq, 4 Kurdish communities in Syria, 5 United States, 6 the global diaspora.</title>' +
+    return '<svg class="map" viewBox="0 0 800 350" role="img" aria-labelledby="' + id + '"><title id="' + id + '">Stylised dot map of the world showing land only, with no borders. Numbered points mark where Kurds for Christ hopes to connect Kurdish Christian communities: 1 England, United Kingdom, 2 Europe, 3 Kurdistan Region of Iraq, 4 Kurdish communities in Syria, 5 United States, 6 the global diaspora.</title>' +
       '<g class="land">' + dots + "</g>" + arcs + hubs + "</svg>";
   }
   var LEGEND = [
-    [1, "United Kingdom", "Headquarters in Liverpool, England", true],
+    [1, "United Kingdom", "Our UK starting point, in England", true],
     [2, "Europe", "Kurdish Christian fellowships across the continent"],
     [3, "Iraq & the Kurdistan Region of Iraq", "Churches, families and partners in the homeland"],
     [4, "Syria", "Kurdish communities in Syria"],
@@ -270,7 +270,7 @@
       '<nav aria-label="Mobile"><ul class="drawer__nav">' + dnav + "</ul></nav>" +
       '<div><p class="drawer__label">Our work</p><ul class="drawer__sub">' + dsub + "</ul></div>" +
       '<div><p class="drawer__label" id="drawer-lang">Language</p>' + langSelector("drawer-lang") + "</div>" +
-      '<p class="drawer__foot">Liverpool, England · info@kurdsforchrist.org<br>Charity registration pending.</p></div></div>';
+      '<p class="drawer__foot">A project of Angel House Foundation<br>Angel House Foundation – charity registration pending.</p></div></div>';
   }
 
   function footerHtml() {
@@ -281,17 +281,17 @@
       return '<a href="#" data-demo="Social media profiles will be linked after launch." aria-label="' + s[0] + ' (placeholder)">' + ic(s[1]) + "</a>";
     }).join("");
     return '<footer class="site-footer on-dark"><img class="footer-sun" src="assets/sun-large.svg" alt=""><div class="container"><div class="footer-top">' +
-      '<div class="footer-brand"><a class="brand" href="index.html"><span class="brand__mark"><img src="assets/logo-emblem.png" alt="" width="79" height="46"></span><span class="brand__text"><span class="brand__name">Kurds for Christ</span><span class="brand__tag">Kurdish Christian charity</span></span></a>' +
+      '<div class="footer-brand"><a class="brand" href="index.html"><span class="brand__mark"><img src="assets/logo-emblem.png" alt="" width="79" height="46"></span><span class="brand__text"><span class="brand__name">Kurds for Christ</span><span class="brand__tag">A project of Angel House Foundation</span></span></a>' +
       '<p class="footer-word">KURDS FOR CHRIST</p><p class="footer-tag">Faith • Community • Heritage • Hope</p>' +
-      '<address class="footer-address">Liverpool, England<br>United Kingdom</address>' +
+      '<address class="footer-address">Angel House Foundation<br>England, United Kingdom</address>' +
       '<div class="footer-contact"><a href="mailto:info@kurdsforchrist.org">' + ic("mail") + ' info@kurdsforchrist.org</a><a href="index.html">' + ic("globe") + " kurdsforchrist.org</a></div>" +
       '<div class="socials" role="group" aria-label="Social media (placeholders)">' + socials + "</div></div>" +
-      col("Organisation", [["About", "about.html"], ["Governance", "governance.html"], ["Trustees", "governance.html#trustees"], ["Policies", "governance.html#policies"], ["Contact", "contact.html"]]) +
+      col("Organisation", [["About", "about.html"], ["Governance", "governance.html"], ["Trustees", "governance.html#trustees"], ["Angel House Foundation", "https://angelhouse.org.uk/"], ["Policies", "governance.html#policies"], ["Contact", "contact.html"]]) +
       col("Our Work", [["Faith &amp; Mission", "faith-mission.html"], ["Community", "community.html"], ["Relief", "relief.html"], ["Heritage", "heritage.html"], ["Mission Partners", "mission-partners.html"], ["Churches", "churches.html"]]) +
       col("Get Involved", [["Donate", "donate.html"], ["Volunteer", "get-involved.html#volunteer"], ["Partner", "get-involved.html#partner"], ["Pray", "get-involved.html#pray"], ["Fundraise", "get-involved.html#fundraise"]]) +
       col("Legal", [["Privacy", "legal.html#privacy"], ["Cookies", "legal.html#cookies"], ["Safeguarding", "legal.html#safeguarding"], ["Terms", "legal.html#terms"]]) +
-      '</div><div class="footer-bottom"><div><span class="reg-pending">' + ic("clock") + " Charity registration pending</span>" +
-      '<p class="footer-statement">Intended to be established in England and Wales as a Charitable Incorporated Organisation. Kurds for Christ is not affiliated with any political party, armed organisation or political movement.</p></div>' +
+      '</div><div class="footer-bottom"><div><span class="reg-pending">' + ic("clock") + " Angel House Foundation – charity registration pending</span>" +
+      '<p class="footer-statement">Kurds for Christ is a faith-based project of Angel House Foundation and is governed by the Foundation’s trustees. It is not affiliated with any political party, armed organisation or political movement.</p></div>' +
       "<p>© " + new Date().getFullYear() + " Kurds for Christ · Private prototype — not for public distribution</p></div></div></footer>" +
       (current === "donate.html" ? "" : '<div class="mobile-bar" role="region" aria-label="Quick actions"><a class="btn btn--outline" href="get-involved.html">Get Involved</a><a class="btn btn--gold" href="donate.html">' + ic("heart") + " Donate</a></div>") +
       '<dialog class="dialog" id="demo-dialog" aria-labelledby="demo-dialog-title"><div class="dialog__body"><div class="dialog__icon">' + icoBox("info") + "</div>" +
